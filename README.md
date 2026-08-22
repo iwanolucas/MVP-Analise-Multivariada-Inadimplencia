@@ -2,6 +2,7 @@
 
 **Da análise descritiva à prescritiva em uma carteira de cartão de crédito**
 
+**Autor:** Lucas Iwano
 **Disciplina:** Machine Learning & Deep Learning — Universidade de Brasília
 **Professor:** Prof. Dr. André Luiz Marques Serrano
 **Base:** *Default of Credit Card Clients* — UCI Machine Learning Repository (ID 350)
